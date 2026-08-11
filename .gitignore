@@ -1,0 +1,16 @@
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Sources et resultats potentiellement volumineux
+*.mp4
+*.avi
+*.mov
+resultats*/
+
+# Fichiers systeme et editeur
+.DS_Store
+Thumbs.db
+.vscode/
